@@ -15,7 +15,7 @@ and I build test automation alongside it.
 | [postman-newman-api-tests](https://github.com/shiri-avitan/postman-newman-api-tests) | Postman · Newman | Auth, CRUD, chained requests, JSON schema, data-driven tests, 3 bugs found |
 | [selenium-java-grafana-automation](https://github.com/shiri-avitan/selenium-java-grafana-automation) | Selenium · Java · TestNG | POM framework with Allure reports and visual tests |
 
-Every project runs in **GitHub Actions** on each push and on a daily schedule.
+The Playwright, Python and Postman projects run their tests in **GitHub Actions** CI.
 
 ### 🛠️ Toolbox
 
